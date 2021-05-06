@@ -38,14 +38,12 @@ Needs improvement: Had slight issues with the balancing of our tasks, this week 
 * Needs testing and styling.
 
 # Wednesday 5/05
-### Alex
-* 
 ### Moises
 * Finished up the final styling touches on P1, practiced for the presentation.
 ### Dominic
-* 
+* Finished P1 requirements and practiced presentation.
 ### Nate
-* 
+* Helped the entire team make sure that all aspects of P1 were working smoothly.
 ### Abdulloh
 * Worked on finishing touches on Support page. Made last few styling changes. Worked with group on practicing the demo and presentation. 
 
