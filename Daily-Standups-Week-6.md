@@ -51,13 +51,15 @@ Needs improvement: Had slight issues with the balancing of our tasks, this week 
 
 # Thursday 5/06
 ### Moises
-* Worked on Aura coding challenge
+* Worked on Aura coding challenge, but ran into errors connecting to APEX controller methods
+* Set up p2 kanban board with basic template cards
 ### Dominic
 * Watched Aura recordings and took notes.
 ### Nate
-* Worked on coding challenges; reviewed Aura framework.
+* Worked on coding challenges, connected to APEX successfully, but ran into errors within the controller
+* [Looked into Aura Component Trailhead](https://trailhead.salesforce.com/content/learn/modules/lex_dev_lc_basics)
 ### Abdulloh
-* 
+* Nearly completed in-class coding challenges but ran into issues connecting to the APEX controller
 
 # Friday 5/07
 ### Alex
