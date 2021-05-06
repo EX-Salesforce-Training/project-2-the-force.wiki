@@ -41,7 +41,7 @@ Needs improvement: Had slight issues with the balancing of our tasks, this week 
 ### Alex
 * 
 ### Moises
-* 
+* Finished up the final styling touches on P1, practiced for the presentation.
 ### Dominic
 * 
 ### Nate
