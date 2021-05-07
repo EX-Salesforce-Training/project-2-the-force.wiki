@@ -59,14 +59,12 @@ Needs improvement: Had slight issues with the balancing of our tasks, this week 
 ### Abdulloh
 * Nearly completed in-class coding challenges but ran into issues connecting to the APEX controller
 
-# Friday 5/07
-### Alex
-* 
+# Friday 5/07 
 ### Moises
-* 
+* Managed to deploy Amplifire P1 to new playground. Determined what features need to be included in project.
 ### Dominic
-* 
+* Continued to hit roadblocks deploying Amplifire P1. Updated objects wiki for Asteria P1.
 ### Nate
-* 
+* Sorted out Github/Playground roadblocks. Completed basic wireframe of application.
 ### Abdulloh
-* 
+* Finished portfolio. Added to backlog. Ran into roadblocks deploying Amplifire P1 to new playground.
