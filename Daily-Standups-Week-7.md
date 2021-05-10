@@ -1,6 +1,7 @@
+# Retrospective
 # Monday 5/10
 ### Alex
-* 
+* null
 ### Moises
 * Finished up my wireframe, studied for the exam and delved into aura components a little more, need to start designing components and subcomponents
 ### Dominic
