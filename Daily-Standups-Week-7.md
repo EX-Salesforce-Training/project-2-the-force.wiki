@@ -6,7 +6,9 @@
 ### Dominic
 * 
 ### Nate
-* 
+* Page layout for  course page created
+* Need to do layout for Quiz page
+* Need to study for admin
 ### Abdulloh
 * 
 # Tuesday 5/11
