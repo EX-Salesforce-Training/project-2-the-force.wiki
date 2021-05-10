@@ -2,7 +2,7 @@
 ### Alex
 * 
 ### Moises
-* 
+* Finished up my wireframe, studied for the exam and delved into aura components a little more, need to start designing components and subcomponents
 ### Dominic
 * Studied for Exam on Monday. Watched recordings and took notes on aura components. 
 ### Nate
