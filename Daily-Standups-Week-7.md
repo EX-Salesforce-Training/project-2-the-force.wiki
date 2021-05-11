@@ -14,13 +14,13 @@ Needs Improvement: The main thing that went we really needed improvement was tha
 * Finished up wireframe for Store page. Studied for exam. 
 # Tuesday 5/11
 ### Moises
-* 
+* Studied for QC. Looked over component library for what could be used in project 2.
 ### Dominic
-* 
+* Studied for QC.
 ### Nate
-* 
+* Finished up design for components. Need to separate out the components into individual ones. 
 ### Abdulloh
-* 
+* Studied for QC. 
 # Wednesday 5/12
 ### Moises
 * 
