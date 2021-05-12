@@ -23,13 +23,13 @@ Needs Improvement: The main thing that went we really needed improvement was tha
 * Studied for QC. 
 # Wednesday 5/12
 ### Moises
-* 
+* Worked on the layout and markup of each component. Researched aura:if to figure out how to use correctly. 
 ### Dominic
-* 
+* Experimented with different components in the library to figure out which ones are going to be appropriate to use inside our own page. 
 ### Nate
-* 
+* Pretty much finished up the layout of the components and separating out each section into their own components. Also used context variables to generate components dynamically. 
 ### Abdulloh
-* 
+* Worked on each component and the layout. Used various slds utilities to layout the components correctly.  
 # Thursday 5/13
 ### Moises
 * 
