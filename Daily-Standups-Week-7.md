@@ -32,13 +32,13 @@ Needs Improvement: The main thing that went we really needed improvement was tha
 * Worked on each component and the layout. Used various slds utilities to layout the components correctly.  
 # Thursday 5/13
 ### Moises
-* 
+* Finished up doing the markup for components. Started work on the logic for contact info and progress bar. 
 ### Dominic
-* 
+* Finishing up markup for components.
 ### Nate
-* 
+* Finished with components. Working on creating new custom junctions objects needed for functionality. 
 ### Abdulloh
-* 
+* Finished up with layout and markup of the components. Started work on logic for displaying available courses. 
 # Friday 5/14
 ### Moises
 * 
