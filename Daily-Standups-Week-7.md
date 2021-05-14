@@ -41,10 +41,10 @@ Needs Improvement: The main thing that went we really needed improvement was tha
 * Finished up with layout and markup of the components. Started work on logic for displaying available courses. 
 # Friday 5/14
 ### Moises
-* 
+* Finishing up Contact component logic. Finished doing the queries for the data. 
 ### Dominic
-* 
+* Was working on getting records from the apex controller. Ran into a problem where all the methods in the controllers and helper were named the same.
 ### Nate
-* 
+*  Navigation logic done. Need to finalize where to use LDS and when its not going to be possible to use it.  
 ### Abdulloh
-* 
+* Finishing up logic for displaying available courses. Need to work on logic for adding the course to cart and also enroll. 
