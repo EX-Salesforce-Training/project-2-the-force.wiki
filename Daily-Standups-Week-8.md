@@ -1,14 +1,21 @@
 # Monday 5/17
 ### Alex
-* 
+* RIP
 ### Moises
-* 
+* Finished learner portal backend logic
+* Need to implement the course component to retrieve enrolled courses
+* Progress Bar: may need to be scrapped
 ### Dominic
-* 
+* Page design complete
+* Halfway done implementing backend logic
 ### Nate
-* 
+* All page navigation and rendering completed
+* Need to impalement and test user context for proper security
+* User metadata progress tracking: may need to be scrapped
 ### Abdulloh
-* 
+* Worked on components over the weekend, completed initializing
+* Need to get shop and shopping cart to communicate
+* Need to implement the learner access junction object
 # Tuesday 5/18
 ### Alex
 * 
