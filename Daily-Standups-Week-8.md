@@ -20,7 +20,9 @@
 ### Alex
 * 
 ### Moises
-* 
+* Successfully implemented the backend logic to retrieve courses, through the use of peer-programming with Nate
+* Set up the experience site so now all that needs to be done is drag and drop the components onto the site
+* Scratched a few more components to be able to have a minimum viable product (MVP)
 ### Dominic
 * Nearly completed logic for events
 * Aura:if seems to have broken
