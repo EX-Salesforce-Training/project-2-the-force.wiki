@@ -22,9 +22,13 @@
 ### Moises
 * 
 ### Dominic
-* 
+* Nearly completed logic for events
+* Aura:if seems to have broken
 ### Nate
-* 
+* Set up the overall navigation component with aura:if
+* Slotted other team components in successfully
+* Aura:if broke for everyone, navigation no longer works
+* Going to replace navigation with CSS hiding
 ### Abdulloh
 * 
 # Wednesday 5/19
