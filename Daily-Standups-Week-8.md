@@ -30,7 +30,7 @@
 * Aura:if broke for everyone, navigation no longer works
 * Going to replace navigation with CSS hiding
 ### Abdulloh
-* 
+* Finished up remaining functionalities. Was struggling with implementing specific component events so we utilized paired programming to get it done. 
 # Wednesday 5/19
 ### Alex
 * 
